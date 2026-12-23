@@ -12,8 +12,8 @@ const TELEGRAM_CHAT_ID = process.env.TELEGRAM_CHAT_ID;
 app.use(cors());
 app.use(express.json());
 
-// Serve static frontend from ../public
-app.use(express.static(path.resolve(__dirname, '..', 'public')));
+// Serve static frontend from backend/public
+app.use(express.static(path.resolve(__dirname, 'public')));
 
 // Health check
 app.get('/health', (req, res) => {
